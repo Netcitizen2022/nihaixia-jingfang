@@ -71,6 +71,12 @@ python3 scripts/verify_clause.py --find 真武汤
 
 当前 v2.5.4（2026-12-02）：规则去冲突、主文件瘦身、脚本加固。详见 [CHANGELOG.md](CHANGELOG.md)。
 
+## 维护
+
+- 本仓库的源就是本地目录（已初始化为 git 仓），改完直接 `git add/commit/push`，不要再从 `/tmp` 克隆搬运文件。
+- 个人资料由 `.gitignore` 排除：`AGENTS.md`、`project-instructions.md`、`*.docx`、`交接文档*`、`待填清单*`、`观察期*`、`evals/`、`*.bak.*`。
+- 推送前先 `git status` 确认无遗漏、`git pull --rebase` 避免分叉；SKILL.md 的 frontmatter 不含 version 字段，版本号以 `CHANGELOG.md` 为准。
+
 ## 许可与来源
 
 - 许可：Mulan PSL-2.0（见 LICENSE）。
