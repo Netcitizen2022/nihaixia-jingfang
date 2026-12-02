@@ -69,7 +69,7 @@ python3 scripts/verify_clause.py --find 真武汤
 
 ## 版本
 
-当前 v2.5.4（2026-12-02）：规则去冲突、主文件瘦身、脚本加固。详见 [CHANGELOG.md](CHANGELOG.md)。
+当前 v2.5.5（2026-12-02）：六标准 A/B 两版并列、晨勃归位为医案观察指标；v2.5.4 起规则去冲突、主文件瘦身、脚本加固。详见 [CHANGELOG.md](CHANGELOG.md)。
 
 ## 维护
 
