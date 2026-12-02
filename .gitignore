@@ -10,7 +10,7 @@ distillation_analysis.txt
 long_lines_analysis.txt
 undistilled_lines.txt
 split_skill.py
-scripts/
+scripts/__pycache__/
 
 # Python
 __pycache__/
@@ -20,3 +20,13 @@ __pycache__/
 Thumbs.db
 Desktop.ini
 .DS_Store
+
+# 个人资料（不上传）
+AGENTS.md
+project-instructions.md
+*.docx
+*.bak.*
+交接文档*
+观察期*
+待填清单*
+evals/
