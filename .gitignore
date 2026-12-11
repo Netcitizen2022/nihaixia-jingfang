@@ -31,3 +31,6 @@ project-instructions.md
 待填清单*
 evals/
 /evals
+
+# 会话状态（含本地路径与提示词草稿）
+.dsh/
