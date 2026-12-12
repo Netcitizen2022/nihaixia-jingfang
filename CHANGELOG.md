@@ -1,5 +1,13 @@
 # nihaixia skill 版本变更记录
 
+## v2.6.4（2026-12-12）新增医师模式（持证中医师身份例外）、description 单行化、资源归位
+
+- **医师模式（`SKILL.md` 新增「医师模式」章节，+15 行）**：持证中医师／执业医师自述身份时，豁免闸门 A／B（可问方问剂量，正常输出方剂组成＋古籍原剂量＋成人常规参考剂量，不再按个人健康提问挡剂量）；闸门 D 给专业参考但「倪师临床大剂量是历史文本、非可复制参考值」警示仍保留；闸门 C（急症急救、肿瘤不延误）、E（联网／来源标注）、F（不编造）对任何人都保留。非医师（含本人李守京）与身份存疑者守原闸门 A–F 一字不改。此内容本次会话前已在正文、未提交未记录，本次补 CHANGELOG。
+- **description 单行化**：frontmatter description 由 8 行 block scalar（740 字符，含知识库覆盖清单＋版本号）压成 1 行 178 字符，补 NOT clause（现代医学诊断／可执行处方剂量须面诊／非中医话题）。按 README 维护约定「frontmatter 不含 version 字段、版本号以本文件为准」，删除 description 内嵌版本号。`SKILL.md` 804 → 798 行。
+- **资源归位**：`expression_style.md` 移入 `references/`（原被 `SKILL.md:606` 用裸文件名引用，已同步改为 `references/expression_style.md`，validate Reference Integrity 通过）；`医师使用说明_v1_20261212.md` 移出到 `/Users/jacklee/health-private/`（给持证中医师朋友的人类交付物，agent 永不读，不入库）。
+- **备份归档**：3 个 `.bak`（`SKILL.md.bak.20261201/20261202`、`modules/01_shanghan_sun.md.bak.20261201`）移入 `/Users/jacklee/Documents/health-archive/`（保留原相对路径）；`.DS_Store`×2 删除。
+- **校验**：`validate_skill.sh` 8 PASS／3 FAIL／3 WARN。3 个 FAIL 为误报——`SKILL.md` 798 行>500（下沉瘦身方案另议）；`README.md`／`CHANGELOG.md` forbidden（本仓库身兼 git 仓库根＋skill 挂载点，两者属仓库层应保留，不因过 validate 而删）。剩余 WARN：`scripts/*.py` 未设可执行位、`name(nihaixia)`≠`folder(health)`。
+
 ## v2.6.3（2026-12-11）新增舌象判读协议：字段、三态、强度分级与「肝郁」的舌/问诊边界
 
 - **新增 `references/舌象判读协议.md`（86 行）**：起因是一个具体缺口——既往观察记录**从未记过「舌边」与「舌下络脉」**，于是「舌上能不能看出肝郁」这类问题无据可答。协议给出：五维（舌质色／舌体形／舌苔／润燥／舌下络脉）× 四区（尖心／中脾胃／边肝胆／根肾）**固定字段与三态写法（看到／未看／条件不足）**；**采集条件卡**（时间、刷牙、饮水、光源、背景、近12小时烟/辛辣/咖啡/药物/酒）；**判读强度 A/B/C 级**（A：≥2 项舌象+≥1 项问诊且连续 2 次同条件复现，方可写「支持X证」；单项只写「倾向」）；以及硬规则「不得凭舌象单独立厥阴证」「脉舌矛盾以舌为准须以两者皆可靠为前提」。
